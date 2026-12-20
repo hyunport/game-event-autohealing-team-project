@@ -122,3 +122,10 @@ flowchart TB
 - Python 품질 검사는 루트 `pyproject.toml` 기준으로 `ruff check .`, `ruff format --check .`를 사용합니다. CI 품질 검사 실패 시 배포하지 않습니다.
 - 동작·계약·설정·오류 처리·실행 절차가 바뀌면 관련 문서와 증거도 갱신합니다. 현행 상세 문서의 진입점은 `docs/ik/`이며 `pre/` 원문은 보존합니다.
 - 커밋에는 의도한 변경만 포함하고 API 키·비밀번호·개인 환경 파일·인증서 비밀정보는 제외합니다.
+
+---
+
+## 8. 회고 (Velog)
+
+- [Team Project 3-1 | LLM이 만든 게임 기획안을 DB·MCP 계약으로 검증하고 테스트 분리하기 🎮](https://velog.io/@hyunport/Team-Project-3-1-LLM%EC%9D%B4-%EB%A7%8C%EB%93%A0-%EA%B2%8C%EC%9E%84-%EA%B8%B0%ED%9A%8D%EC%95%88%EC%9D%84-DBMCP-%EA%B3%84%EC%95%BD%EC%9C%BC%EB%A1%9C-%EA%B2%80%EC%A6%9D%ED%95%98%EA%B3%A0-%ED%85%8C%EC%8A%A4%ED%8A%B8-%EB%B6%84%EB%A6%AC%ED%95%98%EA%B8%B0)
+- [Team Project 3-2 | 발표·UX 시연 흐름을 조율하며 배운 협업 회고 🎤](https://velog.io/@hyunport/Team-Project-3-2-%EB%B0%9C%ED%91%9CUX-%EC%8B%9C%EC%97%B0-%ED%9D%90%EB%A6%84%EC%9D%84-%EC%A1%B0%EC%9C%A8%ED%95%98%EB%A9%B0-%EB%B0%B0%EC%9A%B4-%ED%98%91%EC%97%85-%ED%9A%8C%EA%B3%A0)
